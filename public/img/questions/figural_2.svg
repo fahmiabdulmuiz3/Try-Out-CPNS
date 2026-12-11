@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" font-family="Inter, Arial, sans-serif">
+  <rect width="640" height="160" fill="#ffffff"/>
+  <text x="16" y="22" font-size="13" font-weight="700" fill="#142B4A">Pilih satu gambar poligon dengan jumlah sisi dan titik dalam yang berbeda polanya:</text>
+  <!-- A: Triangle (3 sides) + 3 dots -->
+  <rect x="16" y="34" width="108" height="96" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5"/>
+  <polygon points="70,46 38,108 102,108" fill="none" stroke="#142B4A" stroke-width="2.5"/>
+  <circle cx="70" cy="78" r="3.5" fill="#2563EB"/><circle cx="60" cy="95" r="3.5" fill="#2563EB"/><circle cx="80" cy="95" r="3.5" fill="#2563EB"/>
+  <text x="70" y="150" font-size="13" font-weight="700" text-anchor="middle" fill="#142B4A">A</text>
+
+  <!-- B: Square (4 sides) + 4 dots -->
+  <rect x="140" y="34" width="108" height="96" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5"/>
+  <rect x="168" y="54" width="52" height="52" fill="none" stroke="#142B4A" stroke-width="2.5"/>
+  <circle cx="182" cy="70" r="3.5" fill="#2563EB"/><circle cx="206" cy="70" r="3.5" fill="#2563EB"/>
+  <circle cx="182" cy="92" r="3.5" fill="#2563EB"/><circle cx="206" cy="92" r="3.5" fill="#2563EB"/>
+  <text x="194" y="150" font-size="13" font-weight="700" text-anchor="middle" fill="#142B4A">B</text>
+
+  <!-- C: Pentagon (5 sides) + 5 dots -->
+  <rect x="264" y="34" width="108" height="96" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5"/>
+  <polygon points="318,46 348,68 336,106 300,106 288,68" fill="none" stroke="#142B4A" stroke-width="2.5"/>
+  <circle cx="318" cy="68" r="3.5" fill="#2563EB"/><circle cx="304" cy="80" r="3.5" fill="#2563EB"/><circle cx="332" cy="80" r="3.5" fill="#2563EB"/>
+  <circle cx="310" cy="96" r="3.5" fill="#2563EB"/><circle cx="326" cy="96" r="3.5" fill="#2563EB"/>
+  <text x="318" y="150" font-size="13" font-weight="700" text-anchor="middle" fill="#142B4A">C</text>
+
+  <!-- D: Hexagon (6 sides) + 4 dots (DIFFERENT / CORRECT!) -->
+  <rect x="388" y="34" width="108" height="96" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5"/>
+  <polygon points="442,46 472,63 472,97 442,114 412,97 412,63" fill="none" stroke="#142B4A" stroke-width="2.5"/>
+  <circle cx="432" cy="72" r="3.5" fill="#2563EB"/><circle cx="452" cy="72" r="3.5" fill="#2563EB"/>
+  <circle cx="432" cy="90" r="3.5" fill="#2563EB"/><circle cx="452" cy="90" r="3.5" fill="#2563EB"/>
+  <text x="442" y="150" font-size="13" font-weight="700" text-anchor="middle" fill="#142B4A">D</text>
+
+  <!-- E: Diamond / 4 sides + 4 dots -->
+  <rect x="512" y="34" width="108" height="96" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5"/>
+  <polygon points="566,46 598,80 566,114 534,80" fill="none" stroke="#142B4A" stroke-width="2.5"/>
+  <circle cx="566" cy="66" r="3.5" fill="#2563EB"/><circle cx="554" cy="80" r="3.5" fill="#2563EB"/>
+  <circle cx="578" cy="80" r="3.5" fill="#2563EB"/><circle cx="566" cy="94" r="3.5" fill="#2563EB"/>
+  <text x="566" y="150" font-size="13" font-weight="700" text-anchor="middle" fill="#142B4A">E</text>
+</svg>

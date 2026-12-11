@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 210" width="680" height="210" font-family="Inter, Arial, sans-serif">
+  <rect width="680" height="210" fill="#ffffff"/>
+  <text x="16" y="22" font-size="13" font-weight="700" fill="#142B4A">Jaring-Jaring Kubus (Lipat seluruh sisi membentuk kubus utuh):</text>
+  <!-- Standard T-cross net on left -->
+  <rect x="64" y="38" width="38" height="38" fill="#fff" stroke="#142B4A" stroke-width="1.8"/>
+  <rect x="26" y="76" width="38" height="38" fill="#fff" stroke="#142B4A" stroke-width="1.8"/><circle cx="45" cy="95" r="9" fill="#142B4A"/>
+  <rect x="64" y="76" width="38" height="38" fill="#2563EB" stroke="#142B4A" stroke-width="1.8"/>
+  <rect x="102" y="76" width="38" height="38" fill="#fff" stroke="#142B4A" stroke-width="1.8"/>
+  <rect x="140" y="76" width="38" height="38" fill="#fff" stroke="#142B4A" stroke-width="1.8"/><line x1="146" y1="82" x2="172" y2="108" stroke="#142B4A" stroke-width="2"/>
+  <rect x="64" y="114" width="38" height="38" fill="#fff" stroke="#142B4A" stroke-width="1.8"/>
+  <!-- Actually in standard cross: top=A, left=B(dot), center=C(blue), right=D, far-right=E(diag), bottom=F -->
+  <!-- Wait: opposite pairs: B(dot)-D, C(blue)-E(diag), A-F -->
+  <!-- So cube CANNOT show both C(blue) and E(diag) adjacent, and CANNOT show B(dot) and D adjacent, etc. -->
+  <!-- Let's draw 5 isometric cubes A..E where ONLY E shows valid adjacent faces: Top=C(blue), Front=B(dot), Right=A(blank) -->
+  <text x="210" y="48" font-size="12" font-weight="700" fill="#142B4A">Manakah kubus yang MUNGKIN terbentuk dari jaring-jaring di samping?</text>
+
+  <!-- Cube A: Top=Blue, Front=Diag (Impossible, opposite!) -->
+  <g transform="translate(215,75)">
+    <polygon points="35,0 70,18 35,36 0,18" fill="#2563EB" stroke="#142B4A" stroke-width="1.5"/>
+    <polygon points="0,18 35,36 35,76 0,58" fill="#fff" stroke="#142B4A" stroke-width="1.5"/><line x1="6" y1="28" x2="29" y2="66" stroke="#142B4A" stroke-width="2"/>
+    <polygon points="35,36 70,18 70,58 35,76" fill="#F1F5F9" stroke="#142B4A" stroke-width="1.5"/>
+    <text x="35" y="98" font-size="12" font-weight="700" text-anchor="middle">A</text>
+  </g>
+  <!-- Cube B: Front=Diag, Right=Blue (Impossible, opposite!) -->
+  <g transform="translate(305,75)">
+    <polygon points="35,0 70,18 35,36 0,18" fill="#fff" stroke="#142B4A" stroke-width="1.5"/>
+    <polygon points="0,18 35,36 35,76 0,58" fill="#fff" stroke="#142B4A" stroke-width="1.5"/><line x1="6" y1="28" x2="29" y2="66" stroke="#142B4A" stroke-width="2"/>
+    <polygon points="35,36 70,18 70,58 35,76" fill="#2563EB" stroke="#142B4A" stroke-width="1.5"/>
+    <text x="35" y="98" font-size="12" font-weight="700" text-anchor="middle">B</text>
+  </g>
+  <!-- Cube C: Top=Dot, Front=Diag, Right=Blue (Impossible!) -->
+  <g transform="translate(395,75)">
+    <polygon points="35,0 70,18 35,36 0,18" fill="#fff" stroke="#142B4A" stroke-width="1.5"/><circle cx="35" cy="18" r="7" fill="#142B4A"/>
+    <polygon points="0,18 35,36 35,76 0,58" fill="#fff" stroke="#142B4A" stroke-width="1.5"/><line x1="6" y1="28" x2="29" y2="66" stroke="#142B4A" stroke-width="2"/>
+    <polygon points="35,36 70,18 70,58 35,76" fill="#2563EB" stroke="#142B4A" stroke-width="1.5"/>
+    <text x="35" y="98" font-size="12" font-weight="700" text-anchor="middle">C</text>
+  </g>
+  <!-- Cube D: Top=Blue, Front=Blank, Right=Diag (Impossible!) -->
+  <g transform="translate(485,75)">
+    <polygon points="35,0 70,18 35,36 0,18" fill="#2563EB" stroke="#142B4A" stroke-width="1.5"/>
+    <polygon points="0,18 35,36 35,76 0,58" fill="#fff" stroke="#142B4A" stroke-width="1.5"/>
+    <polygon points="35,36 70,18 70,58 35,76" fill="#fff" stroke="#142B4A" stroke-width="1.5"/><line x1="41" y1="42" x2="64" y2="52" stroke="#142B4A" stroke-width="2"/>
+    <text x="35" y="98" font-size="12" font-weight="700" text-anchor="middle">D</text>
+  </g>
+  <!-- Cube E: Top=Blue, Front=Dot, Right=Blank (VALID! Blue, Dot, Top-flap are mutually adjacent!) -->
+  <g transform="translate(575,75)">
+    <polygon points="35,0 70,18 35,36 0,18" fill="#2563EB" stroke="#142B4A" stroke-width="1.5"/>
+    <polygon points="0,18 35,36 35,76 0,58" fill="#fff" stroke="#142B4A" stroke-width="1.5"/><circle cx="18" cy="47" r="7" fill="#142B4A"/>
+    <polygon points="35,36 70,18 70,58 35,76" fill="#F8FAFC" stroke="#142B4A" stroke-width="1.5"/>
+    <text x="35" y="98" font-size="12" font-weight="700" text-anchor="middle">E</text>
+  </g>
+</svg>

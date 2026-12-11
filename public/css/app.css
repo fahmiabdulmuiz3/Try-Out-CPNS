@@ -1,0 +1,362 @@
+/* CPNS SMART - Main Stylesheet */
+:root {
+    --cpns-navy: #142B4A;
+    --cpns-primary: #2563EB;
+    --cpns-primary-hover: #1D4ED8;
+    --cpns-light-blue: #EFF6FF;
+    --cpns-white: #FFFFFF;
+    --cpns-bg: #F5F7FB;
+    --cpns-success: #16A34A;
+    --cpns-warning: #F59E0B;
+    --cpns-danger: #DC2626;
+    --cpns-text: #1E293B;
+    --cpns-muted: #64748B;
+    --cpns-border: #E2E8F0;
+    --sidebar-width: 264px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--cpns-bg);
+    color: var(--cpns-text);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Cards & UI Surface */
+.card-modern {
+    background: var(--cpns-white);
+    border: 1px solid rgba(226, 232, 240, 0.85);
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(20, 43, 74, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-modern.hover-lift:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(20, 43, 74, 0.08);
+}
+
+.btn-primary {
+    background-color: var(--cpns-primary);
+    border-color: var(--cpns-primary);
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+    background-color: var(--cpns-primary-hover);
+    border-color: var(--cpns-primary-hover);
+}
+
+.btn-navy {
+    background-color: var(--cpns-navy);
+    border-color: var(--cpns-navy);
+    color: #fff;
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+.btn-navy:hover {
+    background-color: #0F2038;
+    color: #fff;
+}
+
+.text-navy { color: var(--cpns-navy) !important; }
+.bg-navy { background-color: var(--cpns-navy) !important; }
+.bg-light-blue { background-color: var(--cpns-light-blue) !important; }
+
+/* Dashboard Shell Layout */
+.app-shell {
+    display: flex;
+    min-height: 100vh;
+}
+
+.app-sidebar {
+    width: var(--sidebar-width);
+    background: linear-gradient(180deg, #142B4A 0%, #0F213B 100%);
+    color: #E2E8F0;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1040;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease;
+    box-shadow: 4px 0 24px rgba(15, 23, 42, 0.08);
+}
+
+.app-sidebar .sidebar-brand {
+    padding: 1.25rem 1.25rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    color: #fff;
+}
+
+.app-sidebar .sidebar-menu {
+    flex: 1;
+    overflow-y: auto;
+    padding: 1rem 0.75rem;
+}
+
+.app-sidebar .menu-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #94A3B8;
+    padding: 0.6rem 0.85rem 0.3rem;
+    font-weight: 600;
+}
+
+.app-sidebar .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: #CBD5E1;
+    padding: 0.62rem 0.9rem;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 0.2rem;
+    transition: all 0.15s ease;
+}
+
+.app-sidebar .nav-link i {
+    font-size: 1.05rem;
+    width: 20px;
+    text-align: center;
+}
+
+.app-sidebar .nav-link:hover {
+    background: rgba(255, 255, 255, 0.09);
+    color: #FFFFFF;
+}
+
+.app-sidebar .nav-link.active {
+    background: var(--cpns-primary);
+    color: #FFFFFF;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+}
+
+.app-main {
+    flex: 1;
+    margin-left: var(--sidebar-width);
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.app-topbar {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--cpns-border);
+    padding: 0.8rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+}
+
+.app-content {
+    padding: 1.5rem;
+    flex: 1;
+}
+
+.sidebar-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 1035;
+}
+
+@media (max-width: 991.98px) {
+    .app-sidebar {
+        transform: translateX(-100%);
+    }
+    .app-sidebar.show {
+        transform: translateX(0);
+    }
+    .sidebar-backdrop.show {
+        display: block;
+    }
+    .app-main {
+        margin-left: 0;
+    }
+}
+
+/* Stat Icon Box */
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    flex-shrink: 0;
+}
+
+/* Badge soft colors */
+.badge-soft-success { background: #DCFCE7; color: #15803D; }
+.badge-soft-danger { background: #FEE2E2; color: #B91C1C; }
+.badge-soft-warning { background: #FEF3C7; color: #B45309; }
+.badge-soft-primary { background: #DBEAFE; color: #1D4ED8; }
+.badge-soft-secondary { background: #F1F5F9; color: #475569; }
+
+/* Public Landing Hero */
+.hero-section {
+    background: linear-gradient(135deg, #142B4A 0%, #1E3A63 55%, #2563EB 100%);
+    color: #FFFFFF;
+    padding: 5rem 0 4.5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::after {
+    content: "";
+    position: absolute;
+    right: -120px;
+    top: -120px;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(96,165,250,0.22) 0%, rgba(37,99,235,0) 70%);
+    pointer-events: none;
+}
+
+/* CAT Exam Specific Styles */
+.cat-header {
+    background: var(--cpns-navy);
+    color: #FFFFFF;
+    padding: 0.75rem 1.25rem;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.15);
+}
+
+.cat-timer-box {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    padding: 0.4rem 0.9rem;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 1.15rem;
+}
+
+.cat-timer-box.timer-danger {
+    background: #DC2626;
+    border-color: #FCA5A5;
+    animation: pulseTimer 1s infinite;
+}
+
+@keyframes pulseTimer {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.78; }
+}
+
+.cat-option-card {
+    border: 1.5px solid var(--cpns-border);
+    border-radius: 12px;
+    padding: 0.85rem 1rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+    background: #FFFFFF;
+    user-select: none;
+}
+
+.cat-option-card:hover {
+    border-color: #93C5FD;
+    background: #F8FAFF;
+}
+
+.cat-option-card.selected {
+    border-color: var(--cpns-primary);
+    background: var(--cpns-light-blue);
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.12);
+}
+
+.cat-option-badge {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: #F1F5F9;
+    color: var(--cpns-navy);
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.cat-option-card.selected .cat-option-badge {
+    background: var(--cpns-primary);
+    color: #FFFFFF;
+}
+
+.cat-nav-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 6px;
+}
+
+.cat-nav-btn {
+    height: 38px;
+    border-radius: 8px;
+    border: 1px solid var(--cpns-border);
+    background: #FFFFFF;
+    color: var(--cpns-text);
+    font-weight: 600;
+    font-size: 0.82rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.12s ease;
+}
+
+.cat-nav-btn.answered {
+    background: var(--cpns-success);
+    border-color: var(--cpns-success);
+    color: #FFFFFF;
+}
+
+.cat-nav-btn.doubtful {
+    background: var(--cpns-warning);
+    border-color: var(--cpns-warning);
+    color: #1E293B;
+}
+
+.cat-nav-btn.current {
+    outline: 2.5px solid var(--cpns-primary);
+    outline-offset: 1px;
+}
+
+/* Tables */
+.table-modern th {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--cpns-muted);
+    background: #F8FAFC;
+    border-bottom: 1px solid var(--cpns-border);
+    padding: 0.85rem 1rem;
+}
+
+.table-modern td {
+    padding: 0.85rem 1rem;
+    vertical-align: middle;
+    border-bottom: 1px solid #F1F5F9;
+}

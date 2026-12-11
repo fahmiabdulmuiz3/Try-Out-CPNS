@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 220" width="700" height="220" font-family="Inter, Arial, sans-serif">
+  <rect width="700" height="220" fill="#ffffff"/>
+  <text x="16" y="24" font-size="13" font-weight="700" fill="#142B4A">Analogi Gambar (Perubahan Bentuk Luar &amp; Isi):</text>
+  <!-- Pair 1: Large hollow circle + small filled square -> Large filled square + small hollow circle -->
+  <rect x="16" y="36" width="80" height="74" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.6"/>
+  <circle cx="56" cy="73" r="26" fill="none" stroke="#142B4A" stroke-width="2.5"/>
+  <rect x="48" y="65" width="16" height="16" fill="#2563EB"/>
+
+  <text x="108" y="80" font-size="22" font-weight="700" fill="#142B4A">:</text>
+
+  <rect x="122" y="36" width="80" height="74" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.6"/>
+  <rect x="136" y="47" width="52" height="52" fill="#2563EB"/>
+  <circle cx="162" cy="73" r="10" fill="#ffffff" stroke="#142B4A" stroke-width="2"/>
+
+  <text x="218" y="80" font-size="22" font-weight="700" fill="#2563EB">=</text>
+
+  <!-- Pair 2: Large hollow triangle + small filled circle -> ? -->
+  <rect x="242" y="36" width="80" height="74" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.6"/>
+  <polygon points="282,45 254,99 310,99" fill="none" stroke="#142B4A" stroke-width="2.5"/>
+  <circle cx="282" cy="81" r="9" fill="#2563EB"/>
+
+  <text x="334" y="80" font-size="22" font-weight="700" fill="#142B4A">:</text>
+
+  <rect x="348" y="36" width="80" height="74" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="388" y="83" font-size="26" font-weight="700" text-anchor="middle" fill="#2563EB">?</text>
+
+  <text x="16" y="132" font-size="13" font-weight="700" fill="#142B4A">Pilihan Jawaban:</text>
+  <!-- A: Large hollow circle + small filled triangle -->
+  <rect x="16" y="142" width="76" height="58" rx="6" fill="#fff" stroke="#64748B" stroke-width="1.5"/>
+  <circle cx="54" cy="171" r="22" fill="none" stroke="#142B4A" stroke-width="2"/>
+  <polygon points="54,162 45,178 63,178" fill="#2563EB"/>
+  <text x="54" y="215" font-size="12" font-weight="700" text-anchor="middle" fill="#142B4A">A</text>
+
+  <!-- B: Large filled circle + small hollow triangle (CORRECT) -->
+  <rect x="108" y="142" width="76" height="58" rx="6" fill="#fff" stroke="#64748B" stroke-width="1.5"/>
+  <circle cx="146" cy="171" r="22" fill="#2563EB"/>
+  <polygon points="146,161 136,179 156,179" fill="#ffffff" stroke="#142B4A" stroke-width="1.8"/>
+  <text x="146" y="215" font-size="12" font-weight="700" text-anchor="middle" fill="#142B4A">B</text>
+
+  <!-- C: Large filled triangle + small hollow circle -->
+  <rect x="200" y="142" width="76" height="58" rx="6" fill="#fff" stroke="#64748B" stroke-width="1.5"/>
+  <polygon points="238,148 214,193 262,193" fill="#2563EB"/>
+  <circle cx="238" cy="177" r="8" fill="#ffffff" stroke="#142B4A" stroke-width="1.8"/>
+  <text x="238" y="215" font-size="12" font-weight="700" text-anchor="middle" fill="#142B4A">C</text>
+
+  <!-- D: Large filled circle + small filled triangle -->
+  <rect x="292" y="142" width="76" height="58" rx="6" fill="#fff" stroke="#64748B" stroke-width="1.5"/>
+  <circle cx="330" cy="171" r="22" fill="#2563EB"/>
+  <polygon points="330,161 320,179 340,179" fill="#142B4A"/>
+  <text x="330" y="215" font-size="12" font-weight="700" text-anchor="middle" fill="#142B4A">D</text>
+
+  <!-- E: Large hollow square + small hollow triangle -->
+  <rect x="384" y="142" width="76" height="58" rx="6" fill="#fff" stroke="#64748B" stroke-width="1.5"/>
+  <rect x="402" y="151" width="40" height="40" fill="none" stroke="#142B4A" stroke-width="2"/>
+  <polygon points="422,162 413,179 431,179" fill="none" stroke="#2563EB" stroke-width="2"/>
+  <text x="422" y="215" font-size="12" font-weight="700" text-anchor="middle" fill="#142B4A">E</text>
+</svg>

@@ -1,0 +1,21 @@
+# CPNS SMART - Apache Security & Routing Rules
+Options -Indexes
+
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>
+
+# Protect sensitive files
+<FilesMatch "\.(sql|md|json|log|ini|lock)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Block direct browser access to internal application folders
+    RewriteRule ^(config|controllers|models|helpers|includes|database|docs)/ - [F,L]
+</IfModule>
